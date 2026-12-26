@@ -1,3 +1,7 @@
+---
+title: Impressum
+---
+
 # Impressum
 
 Angaben gemäß § 18 Abs. 1 MStV
