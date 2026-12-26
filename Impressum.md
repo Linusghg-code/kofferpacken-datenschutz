@@ -10,3 +10,5 @@ Deutschland
 ## Kontakt
 
 E-Mail: linusstudios08@gmail.com
+
+[Datenschutzerklärung](./index.html)
