@@ -27,3 +27,5 @@ Soweit die Datenschutz-Grundverordnung anwendbar ist, hast du insbesondere Recht
 Bei Fragen zum Datenschutz erreichst du mich unter linusstudios08@gmail.com.
 
 Stand: 26.12.2026
+
+[Impressum](./impressum.html)
