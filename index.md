@@ -32,4 +32,4 @@ Bei Fragen zum Datenschutz erreichst du mich unter linusstudios08@gmail.com.
 
 Stand: 26.12.2026
 
-[Impressum](./impressum.html)
+[Impressum](./impressum.md)
