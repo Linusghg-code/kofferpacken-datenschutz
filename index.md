@@ -1,3 +1,7 @@
+---
+title: Datenschutzerklärung
+---
+
 # Datenschutzerklärung
 
 Diese Datenschutzerklärung gilt für die Android-App Kofferpacken.
