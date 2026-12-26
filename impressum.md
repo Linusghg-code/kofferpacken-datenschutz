@@ -15,4 +15,4 @@ Deutschland
 
 E-Mail: linusstudios08@gmail.com
 
-[Datenschutzerklärung](./index.html)
+[Datenschutzerklärung](./index.md)
